@@ -44,14 +44,14 @@
     * Picking aim does not deal as much damage as it should  
 * Speed/Reading tend to score very far apart  
     * Picking speed or reading more damage than it should  
-* A player 2x better than their opponent deals less damage than an opponent that is 2x better at speed  
-    * Aims to deal damage based on actual difference of player’s skills at a each skillset rather than how score calculates the difference  
+* A player 2x better at aim than their opponent deals less damage than an opponent that is 2x better at speed  
+    * Proposal aims to deal damage based on actual difference of player’s skills at a each skillset rather than how score calculates the difference  
   
 ### Per-map multipliers breakdown  
 * Use stddev of last 50 scores to standardize damage  
 * If 100k damage expected per round  
     * <100k stddev = buff map multiplier  
-    * >100k stddev = nerf map multiplier  
+    * \>100k stddev = nerf map multiplier  
   
 ### Benefits of per-map multipliers  
 * Standardizes damage across different skillsets  
@@ -107,7 +107,7 @@ as of 5/2/2026 (original sr to adjusted sr comparison)
 ### Separate Pools Breakdown  
 * Elos 1600+ currently have good pools (keep as is with competitiveness in mind)  
 * Elos -1600 should have different scaling than current (improve player enjoyment)  
-* **Restricting player choice **(filter out low quality maps / reduce their impact on player experience):  
+* **Restricting player choice** (filter out low quality maps / reduce their impact on player experience):  
     * Removing longer maps (3:30+ min)  
         * RFC since shorter maps have more “filler” spreads  
         * Single diff 3* maps are good quality (must be 5+ min)  
@@ -128,7 +128,7 @@ as of 5/2/2026 (original sr to adjusted sr comparison)
 ### Deck building breakdown  
 * Each player creates a deck of up to 10 cards before queueing  
 * Those 10 cards are then added to the total pool of 50 cards (increasing up to 70)  
-    * Average of a bit below 1.5 of your card seen per game  
+    * Average of a bit below 1.5 of your card seen in your hand per game  
   
 ### Benefits of deck building  
 * Increase playfield consistency which is lacking for lower skilled players  
