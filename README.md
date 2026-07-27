@@ -3,8 +3,7 @@
 - Won’t be talking about features already planned like leagues/tiers, higher elo rebalancing, user tagging, group matches, spectating…  
 - Will be mostly talking in the context of standard. Not having mania/taiko/ctb in mind  
 - Points will be in order of my perceived immediate importance  
-  
-—————————————————————————————————————————————  
+
   
 # New player experience issues  
 - When first playing the mode, your environment changes way too much way too quickly  
@@ -32,8 +31,7 @@
 * Quick experience so players can queue up quickly  
 * Creates expectations and teaches new players about the mode  
 * Rounds > hand size forces testing on adj elo  
-  
-—————————————————————————————————————————————  
+
   
 # Balancing  
 - Two methods of balancing  
@@ -135,7 +133,6 @@ as of 5/2/2026 (original sr to adjusted sr comparison)
 ### Benefits of deck building  
 * Increase playfield consistency which is lacking for lower skilled players  
   
-—————————————————————————————————————————————  
   
 # Strategy  
 - Currently there is very little strategy  
